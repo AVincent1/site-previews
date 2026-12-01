@@ -105,7 +105,7 @@ p{margin:0 0 1em}
   .steps{grid-template-columns:1fr}
   .spanel{grid-template-columns:1fr;padding:24px}
   .dock{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e7e3da;z-index:30}
-  .wm{bottom:84px}
+  .wm{display:none}
   .dock__btn{flex:1;justify-content:center;padding:13px 10px;white-space:nowrap}
 }
 @media (max-width:860px){ .top__in{gap:12px} .brand__name{max-width:18ch} }
